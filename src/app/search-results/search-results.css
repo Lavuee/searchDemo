@@ -1,0 +1,10 @@
+.results ul {
+      list-style-type: none;
+      padding: 0;
+    }
+.results li {
+      margin-bottom: 10px;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 8px;
+      text-align: left;
+}

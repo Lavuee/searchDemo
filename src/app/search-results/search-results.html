@@ -1,0 +1,19 @@
+   <div class="results">
+      <h3>Search Results</h3>
+
+      <div *ngIf="loading">Searching...</div>
+      <div *ngIf="!loading && results.length === 0 && query">
+        No results found.
+      </div>
+
+      <ul *ngIf="results.length > 0">
+        <li *ngFor="let item of results">
+          <a [href]="item.url" target="_blank">{{ item.title }}</a>
+          <p>{{ item.description }}</p>
+        </li>
+      </ul>
+
+      <div *ngIf="results.length > 0" class="count">
+        Total Results: {{ results.length }}
+      </div>
+    </div>
